@@ -68,18 +68,21 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
     private Vector3 originalSpriteScale;
 
-    void Start()
+    void Awake()
     {
         myRigidBody = GetComponent<Rigidbody2D>();
 
-        // Gets the characters scripts from their gameobjects
-        osseonScript = osseonGameObject.GetComponent<OsseonChararacterScript>();
-        mycenaScript = mycenaGameObject.GetComponent<MycenaCharacterScript>();
+        // Fetch references early in Awake
+        if (osseonGameObject != null) osseonScript = osseonGameObject.GetComponent<OsseonChararacterScript>();
+        if (mycenaGameObject != null) mycenaScript = mycenaGameObject.GetComponent<MycenaCharacterScript>();
+    }
 
+    void Start()
+    {
+        // Now safe to call initial character setup
         // TEMPARARY, I don't knwo how we want to do this yet, so i'm having it be osseon by default
         SwitchCharacter(Character.Osseon);
 
-        // For Saftey
         if (spriteContainer == null)
         {
             spriteContainer = transform;
@@ -109,22 +112,25 @@ public class NewMonoBehaviourScript : MonoBehaviour
             change.x = Input.GetAxisRaw("Horizontal");
             change.y = Input.GetAxisRaw("Vertical");
 
+            // Make sure we grab the ACTIVE character's animator
+            Animator activeAnim = currentCharacterScript != null ? currentCharacterScript.GetAnimator() : anim;
+
             if (change != Vector3.zero)
             {
                 lookDirection = change.normalized;
 
-                if (anim != null)
+                if (activeAnim != null)
                 {
-                    anim.SetFloat("MoveX", change.x);
-                    anim.SetFloat("MoveY", change.y);
-                    anim.SetBool("moving", true);
+                    activeAnim.SetFloat("MoveX", change.x);
+                    activeAnim.SetFloat("MoveY", change.y);
+                    activeAnim.SetBool("moving", true);
                 }
             }
             else
             {
-                if (anim != null)
+                if (activeAnim != null)
                 {
-                    anim.SetBool("moving", false);
+                    activeAnim.SetBool("moving", false);
                 }
             }
         }
@@ -247,10 +253,21 @@ public class NewMonoBehaviourScript : MonoBehaviour
         spriteContainer.localScale = originalSpriteScale;
         spriteContainer.localRotation = Quaternion.identity;
 
-        // Visual Slash
-        StartCoroutine(SpawnSlashVisual(isDashAttack));
+        // Trigger directional attack on active character
+        if (currentCharacterScript is OsseonChararacterScript osseon)
+        {
+            osseon.TriggerAttack(lookDirection);
+        }
+        else if (currentCharacterScript != null && currentCharacterScript.GetAnimator() != null)
+        {
+            Animator activeAnim = currentCharacterScript.GetAnimator();
+            activeAnim.SetFloat("MoveX", lookDirection.x);
+            activeAnim.SetFloat("MoveY", lookDirection.y);
+            activeAnim.SetTrigger("Attack");
+        }
 
-        // Detect if attack lands on target
+        // Visual Slash & Hit Detection
+        // StartCoroutine(SpawnSlashVisual(isDashAttack));
         DetectHit(isDashAttack);
     }
 

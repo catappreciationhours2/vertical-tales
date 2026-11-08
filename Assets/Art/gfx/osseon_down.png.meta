@@ -1,0 +1,509 @@
+fileFormatVersion: 2
+guid: 2ef771563de254132af2c20ae8193a73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1768277136561132762
+    second: osseon_down_0
+  - first:
+      213: -1345059700774996348
+    second: osseon_down_1
+  - first:
+      213: 3139040241089292315
+    second: osseon_down_2
+  - first:
+      213: -1435664834303720088
+    second: osseon_down_3
+  - first:
+      213: -1541799490465183574
+    second: osseon_down_4
+  - first:
+      213: 5536805491719354493
+    second: osseon_down_5
+  - first:
+      213: -8905054915156279868
+    second: osseon_down_6
+  - first:
+      213: -3287482401861885353
+    second: osseon_down_7
+  - first:
+      213: -1673844597362819737
+    second: osseon_down_8
+  - first:
+      213: 2694735015470600844
+    second: osseon_down_9
+  - first:
+      213: 5730382041147581341
+    second: osseon_down_10
+  - first:
+      213: -4332741273451882775
+    second: osseon_down_11
+  - first:
+      213: -7237494226520112479
+    second: osseon_down_12
+  - first:
+      213: 2927759086749893033
+    second: osseon_down_13
+  - first:
+      213: -8311453097393211191
+    second: osseon_down_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: osseon_down_0
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1766
+        width: 286
+        height: 483
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4db2ddfae2a8810800000000000000
+      internalID: 1768277136561132762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_1
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1762
+        width: 306
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486fc9d1453655de0800000000000000
+      internalID: -1345059700774996348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_2
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1759
+        width: 283
+        height: 492
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18a8c9c77c109b20800000000000000
+      internalID: 3139040241089292315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_3
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 1772
+        width: 280
+        height: 467
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8658ece807e731ce0800000000000000
+      internalID: -1435664834303720088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_4
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 2153
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8c1ff388d6a9ae0800000000000000
+      internalID: -1541799490465183574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_5
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 1761
+        width: 281
+        height: 464
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d783d5c624fa6dc40800000000000000
+      internalID: 5536805491719354493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_6
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 2142
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd73c45cb3ea6480800000000000000
+      internalID: -8905054915156279868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_7
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1199
+        width: 294
+        height: 483
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752acaf5c248062d0800000000000000
+      internalID: -3287482401861885353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_8
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1190
+        width: 297
+        height: 495
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d7bf4053f45c8e0800000000000000
+      internalID: -1673844597362819737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_9
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 1172
+        width: 290
+        height: 514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c829ee0283f956520800000000000000
+      internalID: 2694735015470600844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_10
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 590
+        width: 357
+        height: 490
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9321e50b18668f40800000000000000
+      internalID: 5730382041147581341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_11
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 565
+        width: 380
+        height: 502
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e61a3484c20fd3c0800000000000000
+      internalID: -4332741273451882775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_12
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 540
+        width: 544
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a2045cc8514f8b90800000000000000
+      internalID: -7237494226520112479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_13
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 967
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a146a1a06d71a820800000000000000
+      internalID: 2927759086749893033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: osseon_down_14
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 554
+        width: 308
+        height: 560
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8be82a179c7ac80800000000000000
+      internalID: -8311453097393211191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      osseon_down_0: 1768277136561132762
+      osseon_down_1: -1345059700774996348
+      osseon_down_10: 5730382041147581341
+      osseon_down_11: -4332741273451882775
+      osseon_down_12: -7237494226520112479
+      osseon_down_13: 2927759086749893033
+      osseon_down_14: -8311453097393211191
+      osseon_down_2: 3139040241089292315
+      osseon_down_3: -1435664834303720088
+      osseon_down_4: -1541799490465183574
+      osseon_down_5: 5536805491719354493
+      osseon_down_6: -8905054915156279868
+      osseon_down_7: -3287482401861885353
+      osseon_down_8: -1673844597362819737
+      osseon_down_9: 2694735015470600844
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -28,22 +28,32 @@ public class OsseonChararacterScript : MonoBehaviour, IPlayableCharacter
     public SpriteRenderer spriteRenderer { get; set; }
 
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    // Changed from Start to Awake to ensure components are assigned BEFORE PlayerMovement.Start calls SwitchCharacter
+    void Awake()
     {
         attackSettings = new(attackDuration, dashAttackDuration, attackForwardDashForce, inputBufferWindow);
         hitDetectionSettings = new(attackRange, attackRadius, attackDamage, dashAttackDamage, normalKnockbackForce, dashKnockbackForce);
 
+        // Look on spriteContainer first, fallback to self or children
         if (spriteContainer != null)
         {
             spriteRenderer = spriteContainer.GetComponent<SpriteRenderer>();
             anim = spriteContainer.GetComponent<Animator>();
         }
-        else
+
+        if (anim == null)
         {
-            spriteContainer = transform;
-            spriteRenderer = GetComponent<SpriteRenderer>();
             anim = GetComponent<Animator>();
+        }
+
+        if (anim == null)
+        {
+            anim = GetComponentInChildren<Animator>();
+        }
+
+        if (spriteRenderer == null)
+        {
+            spriteRenderer = GetComponentInChildren<SpriteRenderer>();
         }
     }
 
@@ -51,5 +61,16 @@ public class OsseonChararacterScript : MonoBehaviour, IPlayableCharacter
     void Update()
     {
         
+    }
+
+    public void TriggerAttack(Vector2 attackDirection)
+    {
+        if (anim != null)
+        {
+            // Set facing direction so the Attack Blend Tree chooses the right clip
+            anim.SetFloat("MoveX", attackDirection.x);
+            anim.SetFloat("MoveY", attackDirection.y);
+            anim.SetTrigger("Attack");
+        }
     }
 }
