@@ -1,0 +1,842 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcd778f2cefcc45beb1eb34ad889a40a, type: 3}
+  m_Name: GameAssets
+  m_EditorClassIdentifier: Assembly-CSharp::GameAssets
+  introBuild: {fileID: 8300000, guid: dd382cb39d0074d949ebfece1a5191cf, type: 3}
+  introFadeout: {fileID: 8300000, guid: 67971f0365ac0484682cff39fbdc52b5, type: 3}
+  osseonBattleTheme: {fileID: 8300000, guid: 1404c8fecc39c4819b237581f9381de7, type: 3}
+  mycenaBattleTheme: {fileID: 8300000, guid: ffcf54fdee4b74c32b3e65a706fef9de, type: 3}
+  townMusic: {fileID: 8300000, guid: 84bae1dae292a4a80a71ce0d02ff9914, type: 3}
+  templeMusic: {fileID: 0}
+  osseonSwingSfx: {fileID: 8300000, guid: 1f939e45f60f9417893ec1f816126260, type: 3}
+  osseonHitSfx: {fileID: 8300000, guid: e95536de42e3c422abdd0e1ee3a02a77, type: 3}
+  mycenaSwingSfx: {fileID: 8300000, guid: 1f939e45f60f9417893ec1f816126260, type: 3}
+  mycenaHitSfx: {fileID: 8300000, guid: e95536de42e3c422abdd0e1ee3a02a77, type: 3}
+  dashSfx: {fileID: 8300000, guid: 5ea1ac10d49e1496d8aa4951fd1b5cbc, type: 3}
+  dogBarkSfx: {fileID: 8300000, guid: 482bf3667721e41ea8617b3f8a4ccd83, type: 3}
+  hurtSfx: {fileID: 0}
+  uiClick: {fileID: 8300000, guid: 018cb854871a54495b2cdc394623565d, type: 3}
+  healSfx: {fileID: 0}
+  essenceSfx: {fileID: 0}
+  osseonBlip: {fileID: 8300000, guid: bf6428485e19e409c811959e512a31fa, type: 3}
+  mycenaBlip: {fileID: 8300000, guid: b48776c43b2da4ab3943cc2c48d26562, type: 3}
+  knowledgeBlip: {fileID: 0}
+  otherBlip: {fileID: 0}
+  knowledgeBox: {fileID: -8059869280154023366, guid: e532372a490a7420ca61c230733193d7, type: 3}
+  mycenaBox: {fileID: -8307526548731982498, guid: c74689fbd97cf456b9184704048d3065, type: 3}
+  osseonBox: {fileID: 2159206885909288739, guid: d92a6eba1f90848719c3e7ae08fa5b68, type: 3}
+  otherBox: {fileID: 0}
+  knowledgeDefaultExpression: {fileID: 0}
+  osseonDefaultExpression: {fileID: -8387901202411406144, guid: 1c736aad5ffaa476e9496b0129f95670, type: 3}
+  mycenaDefaultExpression: {fileID: 4953323177528921068, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  rowanDefaultExpression: {fileID: 0}
+  ascleriaDefaultExpression: {fileID: -1185055498771698782, guid: fffd7d8a289ec4fda99f1e0b34b33c38, type: 3}
+  altusDefaultExpression: {fileID: 3364606277662040093, guid: c5e09d0db370a4aab989f25b3a16899e, type: 3}
+  lineExpressions:
+  - who: 0
+    group: RowanFirstMeeting
+    text: Someone approaches, keeping a careful distance. An old man. He stops beside Nona's body.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanFirstMeeting
+    text: ...
+    sprite: {fileID: -6476438483397971080, guid: 71658ea40a3284aaf9a157cfc7ad5fa4, type: 3}
+  - who: 3
+    group: RowanFirstMeeting
+    text: She's...
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanFirstMeeting
+    text: Really dead?
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanFirstMeeting
+    text: That's- that's not supposed to be possible.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanFirstMeeting
+    text: Who are you two?
+    sprite: {fileID: 0}
+  - who: 2
+    group: RowanFirstMeeting
+    text: Well, I'm Mycena!
+    sprite: {fileID: 4953323177528921068, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 1
+    group: RowanFirstMeeting
+    text: And I'm Osseon.
+    sprite: {fileID: 0}
+  - who: 2
+    group: RowanFirstMeeting
+    text: We just woke up in that temple south of here. What's your name?
+    sprite: {fileID: 0}
+  - who: 1
+    group: RowanFirstMeeting
+    text: Who was this woman? Did you know her?
+    sprite: {fileID: 0}
+  - who: 2
+    group: RowanFirstMeeting
+    text: Oh, I hope we didn't do anything bad! She just attacked us out of nowhere! She didn't stop, and she didn't look like she would listen to anything we said either...
+    sprite: {fileID: 0}
+  - who: 2
+    group: RowanFirstMeeting
+    text: Her eyes...why did they look like that?
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanFirstMeeting
+    text: What have you two been doing for the past seven years?
+    sprite: {fileID: 8107219944789986047, guid: 71658ea40a3284aaf9a157cfc7ad5fa4, type: 3}
+  - who: 2
+    group: RowanFirstMeeting
+    text: Well, like I said, we just woke up!
+    sprite: {fileID: 2445425513954271433, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 3
+    group: RowanFirstMeeting
+    text: You have... no recollection of your life?
+    sprite: {fileID: 0}
+  - who: 1
+    group: RowanFirstMeeting
+    text: This is what we try to investigate, elder. We have no information, only our names.
+    sprite: {fileID: 0}
+  - who: 1
+    group: RowanFirstMeeting
+    text: I have come to the conclusion that things do not seem to be dying or growing properly.
+    sprite: {fileID: 0}
+  - who: 1
+    group: RowanFirstMeeting
+    text: Plants wilt and do not recover, the things we fight appear to already be severely injured, so on and so forth.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanFirstMeeting
+    text: Well, you're on the right track, kid. Oh, trust me, I'll explain everything.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanFirstMeeting
+    text: But first, you have to come into the town. It isn't safe out here, I'm sure you're aware!
+    sprite: {fileID: -1394217812864862242, guid: 71658ea40a3284aaf9a157cfc7ad5fa4, type: 3}
+  - who: 2
+    group: TownArrival
+    text: Osseon.
+    sprite: {fileID: 5188836801866748249, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 2
+    group: TownArrival
+    text: Do you... know what to do?
+    sprite: {fileID: -863860623453410054, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 1
+    group: TownArrival
+    text: Well, first we should probably get some food and water. Basic necessities.
+    sprite: {fileID: 0}
+  - who: 1
+    group: TownArrival
+    text: Shelter would also be good-
+    sprite: {fileID: 0}
+  - who: 2
+    group: TownArrival
+    text: Yes, yes, but think about it!
+    sprite: {fileID: 2445425513954271433, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 2
+    group: TownArrival
+    text: How do you know these things?
+    sprite: {fileID: 0}
+  - who: 2
+    group: TownArrival
+    text: I don't know anything about this world. I don't know who these people are! I don't know what this place is!
+    sprite: {fileID: 0}
+  - who: 2
+    group: TownArrival
+    text: But I know what basic necessities are. It feels like I know what I need to survive. I know what food is, what injury and death are, I know how to heal- HOW?
+    sprite: {fileID: 0}
+  - who: 1
+    group: TownArrival
+    text: Now that you mention it...
+    sprite: {fileID: -7734082931320589739, guid: 1c736aad5ffaa476e9496b0129f95670, type: 3}
+  - who: 1
+    group: TownArrival
+    text: I don't remember learning how to fight, how to kill.
+    sprite: {fileID: 0}
+  - who: 1
+    group: TownArrival
+    text: But it feels like I've always known.
+    sprite: {fileID: 0}
+  - who: 2
+    group: TownArrival
+    text: EXACTLY!
+    sprite: {fileID: -3630056959251513045, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 2
+    group: TownArrival
+    text: WHAT is happening?
+    sprite: {fileID: -7634890200310700434, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 2
+    group: TownArrival
+    text: These people look so famished, they look so tired.
+    sprite: {fileID: 2445425513954271433, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 2
+    group: TownArrival
+    text: I want to help them, but I don't know how! I don't know what happened to them!
+    sprite: {fileID: 0}
+  - who: 2
+    group: TownArrival
+    text: I know this isn't normal. The people are supposed to be happier, these plants are supposed to be green and vibrant, the animals shouldn't be rabidly attacking people like this!
+    sprite: {fileID: 0}
+  - who: 2
+    group: TownArrival
+    text: It's wrong, it's all so wrong, but I don't know how I know that!
+    sprite: {fileID: 0}
+  - who: 2
+    group: TownArrival
+    text: The same way I know you, but your face is new to me!
+    sprite: {fileID: 0}
+  - who: 0
+    group: TownArrival
+    text: Osseon, you take Mycena's hands in your own.
+    sprite: {fileID: 0}
+  - who: 0
+    group: TownArrival
+    text: There is something familiar about that gesture that you cannot pin down.
+    sprite: {fileID: 0}
+  - who: 1
+    group: TownArrival
+    text: Alright! Listen. Listen to me.
+    sprite: {fileID: -8387901202411406144, guid: 1c736aad5ffaa476e9496b0129f95670, type: 3}
+  - who: 1
+    group: TownArrival
+    text: We're going to start at the basics.
+    sprite: {fileID: 0}
+  - who: 1
+    group: TownArrival
+    text: We'll get some food and water. Perhaps a place to rest.
+    sprite: {fileID: 0}
+  - who: 1
+    group: TownArrival
+    text: And then, we'll try to figure out what's happening.
+    sprite: {fileID: 0}
+  - who: 1
+    group: TownArrival
+    text: Whatever situation we're in, there has to be a reason for this.
+    sprite: {fileID: 0}
+  - who: 1
+    group: TownArrival
+    text: And we will figure it out. Together.
+    sprite: {fileID: 0}
+  - who: 2
+    group: TownArrival
+    text: ...
+    sprite: {fileID: 0}
+  - who: 2
+    group: TownArrival
+    text: Alright.
+    sprite: {fileID: 0}
+  - who: 2
+    group: TownArrival
+    text: The elder seems nice.
+    sprite: {fileID: 0}
+  - who: 2
+    group: TownArrival
+    text: Can we go talk to him?
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Ah! Welcome! Welcome to our little town.
+    sprite: {fileID: -109429191605411246, guid: 71658ea40a3284aaf9a157cfc7ad5fa4, type: 3}
+  - who: 3
+    group: RowanSecondTalk
+    text: Let's start with some introductions, shall we?
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: My name is Rowan. I am the elder of this town, which means you can come to me if you need anything.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: I know everyone here, and, if you asked them, they'll tell you I'm their leader, but I REALLY don't think that's the case.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: What are your names?
+    sprite: {fileID: 0}
+  - who: 2
+    group: RowanSecondTalk
+    text: Well, I'm Mycena, and this here is Osseon! We're new here, and I think we're also basically new to everything, considering we don't really know much.
+    sprite: {fileID: 5188836801866748249, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 1
+    group: RowanSecondTalk
+    text: Elder, what do you know about the trouble that plagues this world? Due to our lack of memory, we are unfortunately quite behind on current events.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: No memory at all...
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: I assume you two have no idea what the Stagnation is?
+    sprite: {fileID: 0}
+  - who: 2
+    group: RowanSecondTalk
+    text: Well, I know what the word means, but you say it like it's something else.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Indeed, it is.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Seven years ago, the stagnation completely changed life for everyone.
+    sprite: {fileID: -5387970970326635891, guid: 71658ea40a3284aaf9a157cfc7ad5fa4, type: 3}
+  - who: 3
+    group: RowanSecondTalk
+    text: Things stopped growing. Things stopped dying. And their respective gods, those we know as Death and Regrowth, stopped responding to our pleas.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: As you would imagine, this was horrific.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Farms shut down since crops wouldn't grow. People couldn't heal from illness or injury, and those affected were doomed to never succumb to death.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Many, many people have been...not killed, but put out of commission anyways. Whether you die or not, there's only so much a body can take before death is the only logical next step.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Essentially, it's an apocalypse that never lets up.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Which is why I'm so confused as to why...
+    sprite: {fileID: -6476438483397971080, guid: 71658ea40a3284aaf9a157cfc7ad5fa4, type: 3}
+  - who: 3
+    group: RowanSecondTalk
+    text: Yes, exactly. From what I saw of your fight earlier, you two seem to have abilities that were usually given to priests of Death and Regrowth, even though all those priests lost their magics as a result of the stagnation.
+    sprite: {fileID: -1394217812864862242, guid: 71658ea40a3284aaf9a157cfc7ad5fa4, type: 3}
+  - who: 3
+    group: RowanSecondTalk
+    text: Now, you two confuse me, certainly, but I'm old, and I can see a blessing when it... uh...
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Turns up to the city gates and finally gives an old friend an honorable death?
+    sprite: {fileID: 0}
+  - who: 2
+    group: RowanSecondTalk
+    text: That woman was your friend?
+    sprite: {fileID: 410866593895632284, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 3
+    group: RowanSecondTalk
+    text: Indeed, her name was Nona!
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: She was a sweetheart, once.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Actually, she was the mayor before I had to step up.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: She tried to negotiate with some apostles of Destruction who were planning to lay waste to our city.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: As they do.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: This was at the beginning of the stagnation, and, well...
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Things didn't go well for her.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: In fact, she was one of the first people in our town to fall to the weird effects of the stagnation.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: She wasn't horribly injured, but they stole her food and supplies, and she...
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Well, she turned into what we have very creatively begun calling starvers.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Actually, did the apostles of knowledge loan us that word? Perhaps.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: They're driven mad by starvation, and will attack anything that moves.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Poor Nona's been patrolling our city walls for ages now. She probably still somewhat recognizes this place.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Well, recognized.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Gods, it's been so long since that's happened.
+    sprite: {fileID: 0}
+  - who: 2
+    group: RowanSecondTalk
+    text: Well, that explains the cannibalistic rage, I suppose.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: As it stands, you've done us a great service.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Do you two need anything? Unfortunately, we don't have much to our name, but I'll do my best.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Hey, we don't know that they're dead!
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Unfortunately, the main priesthood of the duality left sometime back. They were stationed in the temple outside the city, which I think must be the ruin you two came from.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: I'm really the only one left.
+    sprite: {fileID: 0}
+  - who: 2
+    group: RowanSecondTalk
+    text: You were a priest?
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: I was a farmer. I'm a priest of the duality by default.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Unfortunately, I don't think I have much to contribute that isn't intuitive.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: The Gods of death and Regrowth are very widely revered, and, uh...
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Man, I've never had to explain them.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: One represents death, the end of life. The other represents growth and recovery. Life blossoming from what death leaves behind.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: 'They exist in a cycle: life feeds into death, and death comes for every living thing.'
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: As the people in the temple would say,
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: When Death plucks the souls from the bodies of the living, Regrowth is their ever-watchful shadow, inspecting the materials for their next piece of art.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: When Regrowth paints life upon the earth, Death gives critique.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: It's a fancy way of putting it, but I like it. It makes sense.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: I'm a farmer, so I was dependent on them for the cycle of my crops.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Well, I hesitate to ask more of you. You have already done us a great service.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: But... the people would hate me if I didn't ask.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: You are, of course, welcome to stay here for as long as you want. We have land to spare, but not much in the way of food.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: But, if you really want to help...
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: How much do you two know about farming? About growing things?
+    sprite: {fileID: 0}
+  - who: 2
+    group: RowanSecondTalk
+    text: It comes to me intuitively!
+    sprite: {fileID: -3630056959251513045, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 3
+    group: RowanSecondTalk
+    text: Good, that does align with what I know of the priests of regrowth.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: Well, if you know how to grow things, and given that your friend here can kill things, as we established...
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: The best way to help us would be to restart our farms.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: We've been in a state of famine since the Stagnation hit, you see. We had stocked up for war, so we had enough rations to last us for a while.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: But we're running short, and unfortunately, you do appear to be the only two people capable of running a farm.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: So, what do you say? We can give you the old farmhouse, it's large and well-furnished. I can show you guys around farming, and well...
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: If we started growing things again, it would bring a lot of hope to our people.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanSecondTalk
+    text: And also just general health. The vitamin deficiencies are starting to creep in.
+    sprite: {fileID: 0}
+  - who: 2
+    group: RowanSecondTalk
+    text: Of course! If it helps the people to be less sad.
+    sprite: {fileID: 0}
+  - who: 1
+    group: RowanSecondTalk
+    text: We appreciate the shelter and the guidance, elder. We will need it.
+    sprite: {fileID: 0}
+  - who: 0
+    group: RowanSecondTalk
+    text: And so the two of you found a place to belong, for now.
+    sprite: {fileID: 0}
+  - who: 3
+    group: RowanRepeat
+    text: Take your time, you two. The farm isn't going anywhere. Neither, I suppose, are we.
+    sprite: {fileID: -6475159308669727767, guid: 71658ea40a3284aaf9a157cfc7ad5fa4, type: 3}
+  - who: 4
+    group: SiblingsTalk
+    text: Oh, hello hello! New faces! Been a while since that's happened.
+    sprite: {fileID: -8270580473003575450, guid: fffd7d8a289ec4fda99f1e0b34b33c38, type: 3}
+  - who: 4
+    group: SiblingsTalk
+    text: Actually, good timing. Say, strangers, are you busy, or would you be willing to help me with something?
+    sprite: {fileID: 0}
+  - who: 4
+    group: SiblingsTalk
+    text: Wonderful! Say, Altus and I think we found something interesting under this rock here.
+    sprite: {fileID: 0}
+  - who: 4
+    group: SiblingsTalk
+    text: Unfortunately, it's rather stuck. We need more manpower. You think you could help us pull it out?
+    sprite: {fileID: -1185055498771698782, guid: fffd7d8a289ec4fda99f1e0b34b33c38, type: 3}
+  - who: 4
+    group: SiblingsTalk
+    text: Nice!
+    sprite: {fileID: 0}
+  - who: 4
+    group: SiblingsTalk
+    text: On the count of three!
+    sprite: {fileID: 0}
+  - who: 4
+    group: SiblingsTalk
+    text: One! Two! Three!
+    sprite: {fileID: 3010833211751195442, guid: fffd7d8a289ec4fda99f1e0b34b33c38, type: 3}
+  - who: 0
+    group: SiblingsTalk
+    text: All four of you pull at the boulder. The amount of force is unprecedented, and Altus staggers backward, losing their balance and falling backwards onto the ground.
+    sprite: {fileID: 0}
+  - who: 5
+    group: SiblingsTalk
+    text: Good gods above, that hurts!
+    sprite: {fileID: 2695778840032060255, guid: c5e09d0db370a4aab989f25b3a16899e, type: 3}
+  - who: 5
+    group: SiblingsTalk
+    text: Thank goodness that fall didn't break any skin, but that will certainly leave a bruise.
+    sprite: {fileID: 0}
+  - who: 5
+    group: SiblingsTalk
+    text: Ascleria, you need to stop roping me into things like this...
+    sprite: {fileID: 0}
+  - who: 5
+    group: SiblingsTalk
+    text: These elbows will never heal now!
+    sprite: {fileID: 0}
+  - who: 2
+    group: SiblingsTalk
+    text: Oh, I can help with that!
+    sprite: {fileID: 4953323177528921068, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 5
+    group: SiblingsTalk
+    text: Oh? New techniques?
+    sprite: {fileID: 3980685250874995857, guid: c5e09d0db370a4aab989f25b3a16899e, type: 3}
+  - who: 5
+    group: SiblingsTalk
+    text: Well, I'm sure Ascleria will be interested in whatever method you have to help.
+    sprite: {fileID: -8920560396706583049, guid: c5e09d0db370a4aab989f25b3a16899e, type: 3}
+  - who: 5
+    group: SiblingsTalk
+    text: She's a doctor, you know!
+    sprite: {fileID: 0}
+  - who: 4
+    group: SiblingsTalk
+    text: Was.
+    sprite: {fileID: -1185055498771698782, guid: fffd7d8a289ec4fda99f1e0b34b33c38, type: 3}
+  - who: 5
+    group: SiblingsTalk
+    text: I'd argue you still are, sister! We do what we can in these circumstances.
+    sprite: {fileID: 0}
+  - who: 2
+    group: SiblingsTalk
+    text: No, I mean, show me your elbow. I can genuinely help!
+    sprite: {fileID: 0}
+  - who: 5
+    group: SiblingsTalk
+    text: Oh, sure. Try your worst, kid!
+    sprite: {fileID: 0}
+  - who: 0
+    group: SiblingsTalk
+    text: You take Altus's hands in yours, and they look at you, slightly bemused.
+    sprite: {fileID: 0}
+  - who: 0
+    group: SiblingsTalk
+    text: 'They were right: the skin has not been broken, but you can sense the broken blood vessels. In addition, you see a mildly strained ankle, and a few superficial cuts on their face.'
+    sprite: {fileID: 0}
+  - who: 0
+    group: SiblingsTalk
+    text: That same power travels through you, and you are accustomed to it now.
+    sprite: {fileID: 0}
+  - who: 0
+    group: SiblingsTalk
+    text: You feel their body mend as you direct this power through them.
+    sprite: {fileID: 0}
+  - who: 5
+    group: SiblingsTalk
+    text: ...
+    sprite: {fileID: 2695778840032060255, guid: c5e09d0db370a4aab989f25b3a16899e, type: 3}
+  - who: 5
+    group: SiblingsTalk
+    text: WHAT
+    sprite: {fileID: -4235955170259344405, guid: c5e09d0db370a4aab989f25b3a16899e, type: 3}
+  - who: 0
+    group: SiblingsTalk
+    text: They feel their elbows, squeezing them to try and find any sign of pain. Then, they put their weight on the injured ankle, stand on it, and hop around.
+    sprite: {fileID: 0}
+  - who: 4
+    group: SiblingsTalk
+    text: Altus, stop, you'll injure it further-
+    sprite: {fileID: 3010833211751195442, guid: fffd7d8a289ec4fda99f1e0b34b33c38, type: 3}
+  - who: 5
+    group: SiblingsTalk
+    text: The pain is gone! How in the world did you manage to do that?
+    sprite: {fileID: 3980685250874995857, guid: c5e09d0db370a4aab989f25b3a16899e, type: 3}
+  - who: 2
+    group: SiblingsTalk
+    text: I can heal people properly. I told you to let me try.
+    sprite: {fileID: 0}
+  - who: 4
+    group: SiblingsTalk
+    text: Gone, gone? As in, healed, gone?
+    sprite: {fileID: -1185055498771698782, guid: fffd7d8a289ec4fda99f1e0b34b33c38, type: 3}
+  - who: 5
+    group: SiblingsTalk
+    text: Yes! My ankle's fine, my elbows are fine!
+    sprite: {fileID: -8920560396706583049, guid: c5e09d0db370a4aab989f25b3a16899e, type: 3}
+  - who: 5
+    group: SiblingsTalk
+    text: How did you manage to do that? Is the world finally back to normal?
+    sprite: {fileID: 3980685250874995857, guid: c5e09d0db370a4aab989f25b3a16899e, type: 3}
+  - who: 1
+    group: SiblingsTalk
+    text: No, not that fast. Yes, we hold the power of the dead gods, but we aren't sure why.
+    sprite: {fileID: 0}
+  - who: 5
+    group: SiblingsTalk
+    text: Fascinating. Fascinating!
+    sprite: {fileID: 0}
+  - who: 4
+    group: SiblingsTalk
+    text: Perhaps, then, there is hope?
+    sprite: {fileID: -8270580473003575450, guid: fffd7d8a289ec4fda99f1e0b34b33c38, type: 3}
+  - who: 4
+    group: SiblingsTalk
+    text: I will keep an eye on my own magic, that which I lost.
+    sprite: {fileID: 0}
+  - who: 4
+    group: SiblingsTalk
+    text: Perhaps the world is starting to heal.
+    sprite: {fileID: 0}
+  - who: 5
+    group: SiblingsRepeat
+    text: Still not a single twinge! Ascleria, I may never forgive you for being right about this rock.
+    sprite: {fileID: 2695778840032060255, guid: c5e09d0db370a4aab989f25b3a16899e, type: 3}
+  - who: 4
+    group: SiblingsRepeat
+    text: I said nothing!
+    sprite: {fileID: 1105284671674049845, guid: fffd7d8a289ec4fda99f1e0b34b33c38, type: 3}
+  - who: 0
+    group: CorridorTutorial
+    text: Something moves ahead. The creatures out here are already half-dead, and very, very hungry.
+    sprite: {fileID: 0}
+  - who: 0
+    group: CorridorTutorial
+    text: Bodies tire. When one of you falls, the other must carry on.
+    sprite: {fileID: 0}
+  - who: 0
+    group: CorridorTutorial
+    text: If one of you falls, the other fights on. If you both fall, it is over.
+    sprite: {fileID: 0}
+  - who: 1
+    group: CutsceneController
+    text: You, stranger, are familiar to me. Why?
+    sprite: {fileID: -7734082931320589739, guid: 1c736aad5ffaa476e9496b0129f95670, type: 3}
+  - who: 2
+    group: CutsceneController
+    text: Oh, thank goodness you're here!
+    sprite: {fileID: 4953323177528921068, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 2
+    group: CutsceneController
+    text: I know you.
+    sprite: {fileID: 0}
+  - who: 2
+    group: CutsceneController
+    text: But I don't know why.
+    sprite: {fileID: 5188836801866748249, guid: 6194b45c32584417ab4d955d31f29809, type: 3}
+  - who: 2
+    group: CutsceneController
+    text: What's your name? I can't seem to remember, for the life of me.
+    sprite: {fileID: 0}
+  - who: 1
+    group: CutsceneController
+    text: I am Osseon. And you are Mycena, this I know.
+    sprite: {fileID: -8387901202411406144, guid: 1c736aad5ffaa476e9496b0129f95670, type: 3}
+  - who: 0
+    group: PlantInteractable
+    text: The plants here look dead.
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: You take one of the wilted leaves in your hand, and the stem splits.
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: Oh!
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: It's still green inside! Perhaps you can still save this plant.
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: Mycena, this comes intuitively to you.
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: You feel a surge of power through you. It twists and turns, splits and grows barbs within you. It feels as though it will tear through you. For a moment, you want to resist it.
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: Instead, you redirect it. It flows through this poor plant.
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: The shrivelled leaves rise in an ecstasy of color and life, stalks burgeoning with new growth. It looks pristine, emerald green. Alive.
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: You feel the soil beneath the plant. It is loose and dry. You get the sense that without nutrition, it won't be long before this plant is in bad shape again.
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: But, for now, it is healthy. You give it a few pats, it did a good job.
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: Osseon, this comes naturally to you. The power that flows through you is crisp and direct, like clear water in a flowing stream.
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: This plant is tired. It has fought long enough.
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: You sever its connection to life. It wilts and withers in your hands. You hold it, for a while.
+    sprite: {fileID: 0}
+  - who: 0
+    group: PlantInteractable
+    text: As it decays, it will enrich the soil for these poor other plants.
+    sprite: {fileID: 0}
+  - who: 0
+    group: TempleTutorial
+    text: The temple is quiet. Wander a little, little ones. See what your bodies remember.
+    sprite: {fileID: 0}
+  - who: 0
+    group: TempleTutorial
+    text: Life and death. Two hands of the same cycle. That is all you need to know, for now.
+    sprite: {fileID: 0}
+  expressionHeight: 250
+  expressionBoxOverlap: 26
+  expressionSideOffset: 0
+  dialoguePadLeft: 90
+  dialoguePadTop: 46
+  dialoguePadRight: 120
+  dialoguePadBottom: 40
+  dialogueFont: {fileID: 11400000, guid: b4b8e94d2253248deb521968cdd63602, type: 2}
+  narratorFont: {fileID: 11400000, guid: b4b8e94d2253248deb521968cdd63602, type: 2}
+  warmFilterColor: {r: 0.7830189, g: 0.46396646, b: 0.18098079, a: 1}
+  warmFilterMaxStrength: 0.2
+  townRowanSprite: {fileID: 6099314452331308315, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  townAscleriaSprite: {fileID: -825451624527187709, guid: 9c9b10f2fd7444801aefe3c06ac0e4d7, type: 3}
+  townAltusSprite: {fileID: 8207442471080936945, guid: 9c9b10f2fd7444801aefe3c06ac0e4d7, type: 3}
+  townNpcScale: 0.5
+  townNameLabels: 0
+  rowanArenaSprite: {fileID: 0}
+  rowanArenaScale: 0.5
+  rowanWalkUp:
+  - {fileID: -5367807475253127228, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: -2702822719789156344, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: -5367807475253127228, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: 1786134073736711710, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: -5367807475253127228, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  rowanWalkDown:
+  - {fileID: 6099314452331308315, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: 2297159529223144269, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: 6099314452331308315, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: -7169732776838634075, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: 6099314452331308315, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  rowanWalkLeft:
+  - {fileID: -4110863405553090552, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: 9001288242299566687, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: -4110863405553090552, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: -1481240794648247929, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: -4110863405553090552, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  rowanWalkRight:
+  - {fileID: 2876916586794736825, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: 994548779259077097, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: 2876916586794736825, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: 4431510725232943605, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  - {fileID: 2876916586794736825, guid: 05e6c879d96b946189a989049a1ae9ad, type: 3}
+  rowanWalkFps: 7
+  alivePlant: {fileID: 21300000, guid: 17e244d20256b4aa5bda20636e0e4df4, type: 3}
+  deadPlant: {fileID: 21300000, guid: 45db5f183e1b947bdb992a2b6f468e5a, type: 3}

@@ -1,0 +1,691 @@
+fileFormatVersion: 2
+guid: 4b01712037428442d8ffd75646c304f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2724015448163568037
+    second: nona_0
+  - first:
+      213: -7336635229772044718
+    second: nona_1
+  - first:
+      213: -1441715146127383112
+    second: nona_2
+  - first:
+      213: 6873222165060291833
+    second: nona_3
+  - first:
+      213: 3583073810590119791
+    second: nona_4
+  - first:
+      213: 976178384391608106
+    second: nona_5
+  - first:
+      213: 3112324464041734154
+    second: nona_6
+  - first:
+      213: -8423110420730530173
+    second: nona_7
+  - first:
+      213: -2899834825511432420
+    second: nona_8
+  - first:
+      213: 5054607217171272716
+    second: nona_9
+  - first:
+      213: -6902277472679491126
+    second: nona_10
+  - first:
+      213: -5661141620552703594
+    second: nona_11
+  - first:
+      213: 5651200285133251740
+    second: nona_12
+  - first:
+      213: 1480351726589463584
+    second: nona_13
+  - first:
+      213: 6532162903097302487
+    second: nona_14
+  - first:
+      213: -3925919270216213109
+    second: nona_15
+  - first:
+      213: 10365216766547715
+    second: nona_16
+  - first:
+      213: 7288841195734770209
+    second: nona_17
+  - first:
+      213: 8367516226796524740
+    second: nona_18
+  - first:
+      213: -345036517615689863
+    second: nona_19
+  - first:
+      213: 9054005821812671374
+    second: nona_20
+  - first:
+      213: -557052755139144713
+    second: nona_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nona_0
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 3265
+        width: 449
+        height: 526
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56b881e16a523ad0800000000000000
+      internalID: -2724015448163568037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_1
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 3259
+        width: 444
+        height: 511
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25622d231290f2a90800000000000000
+      internalID: -7336635229772044718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_2
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 3257
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5e6cf86bffdfbe0800000000000000
+      internalID: -1441715146127383112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_3
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 3202
+        width: 445
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc82caa427926f50800000000000000
+      internalID: 6873222165060291833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_4
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 2696
+        width: 455
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67ba3495a2a9b130800000000000000
+      internalID: 3583073810590119791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_5
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 2703
+        width: 452
+        height: 494
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27931f81151c8d00800000000000000
+      internalID: 976178384391608106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_6
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 2693
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0037f83c92313b20800000000000000
+      internalID: 3112324464041734154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_7
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 2638
+        width: 451
+        height: 500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386377c23b91b1b80800000000000000
+      internalID: -8423110420730530173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_8
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 2128
+        width: 289
+        height: 541
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f85161797b1c7d0800000000000000
+      internalID: -2899834825511432420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_9
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 2639
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c049e9acb72952640800000000000000
+      internalID: 5054607217171272716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_10
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 2120
+        width: 285
+        height: 521
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac902cb553f2630a0800000000000000
+      internalID: -6902277472679491126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_11
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 2105
+        width: 289
+        height: 541
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691e6cba0b59f61b0800000000000000
+      internalID: -5661141620552703594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_12
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 2616
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9424fdc7b81d6e40800000000000000
+      internalID: 5651200285133251740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_13
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 2616
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c40065d044b8410800000000000000
+      internalID: 1480351726589463584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_14
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1528
+        width: 368
+        height: 513
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd591e2d87e6aa50800000000000000
+      internalID: 6532162903097302487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_15
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1998
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dd6e169355489c0800000000000000
+      internalID: -3925919270216213109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_16
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 1518
+        width: 319
+        height: 502
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307d3671c13d42000800000000000000
+      internalID: 10365216766547715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_17
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1547
+        width: 322
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1222108137a272560800000000000000
+      internalID: 7288841195734770209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_18
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 878
+        width: 738
+        height: 561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4168edca36f1470800000000000000
+      internalID: 8367516226796524740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_19
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 888
+        width: 747
+        height: 555
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f9af48d1f263bf0800000000000000
+      internalID: -345036517615689863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_20
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 88
+        width: 829
+        height: 609
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e838673235a46ad70800000000000000
+      internalID: 9054005821812671374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nona_21
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 67
+        width: 731
+        height: 563
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f357c87873f448f0800000000000000
+      internalID: -557052755139144713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      nona_0: -2724015448163568037
+      nona_1: -7336635229772044718
+      nona_10: -6902277472679491126
+      nona_11: -5661141620552703594
+      nona_12: 5651200285133251740
+      nona_13: 1480351726589463584
+      nona_14: 6532162903097302487
+      nona_15: -3925919270216213109
+      nona_16: 10365216766547715
+      nona_17: 7288841195734770209
+      nona_18: 8367516226796524740
+      nona_19: -345036517615689863
+      nona_2: -1441715146127383112
+      nona_20: 9054005821812671374
+      nona_21: -557052755139144713
+      nona_3: 6873222165060291833
+      nona_4: 3583073810590119791
+      nona_5: 976178384391608106
+      nona_6: 3112324464041734154
+      nona_7: -8423110420730530173
+      nona_8: -2899834825511432420
+      nona_9: 5054607217171272716
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

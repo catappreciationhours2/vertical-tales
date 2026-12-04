@@ -1,0 +1,457 @@
+fileFormatVersion: 2
+guid: c5e09d0db370a4aab989f25b3a16899e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3364606277662040093
+    second: altus_expr_0
+  - first:
+      213: -5454020479982089
+    second: altus_expr_1
+  - first:
+      213: 3980685250874995857
+    second: altus_expr_2
+  - first:
+      213: -9068066495378548939
+    second: altus_expr_3
+  - first:
+      213: -8920560396706583049
+    second: altus_expr_4
+  - first:
+      213: 2545870137479082720
+    second: altus_expr_5
+  - first:
+      213: 970588829242001192
+    second: altus_expr_6
+  - first:
+      213: -4582983462697075954
+    second: altus_expr_7
+  - first:
+      213: -6527460997598349248
+    second: altus_expr_8
+  - first:
+      213: 2695778840032060255
+    second: altus_expr_9
+  - first:
+      213: 48194798833415087
+    second: altus_expr_10
+  - first:
+      213: -4235955170259344405
+    second: altus_expr_11
+  - first:
+      213: -8265429537142131676
+    second: altus_expr_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: altus_expr_0
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1536
+        width: 499
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d106815459b71be20800000000000000
+      internalID: 3364606277662040093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altus_expr_1
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1806
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f561b6e89f9ceff0800000000000000
+      internalID: -5454020479982089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altus_expr_2
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1529
+        width: 499
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1947a05252c3e3730800000000000000
+      internalID: 3980685250874995857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altus_expr_3
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 1799
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537175f2191c72280800000000000000
+      internalID: -9068066495378548939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altus_expr_4
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 1522
+        width: 499
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fde2e4159dc33480800000000000000
+      internalID: -8920560396706583049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altus_expr_5
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 1792
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e237b4c66fb45320800000000000000
+      internalID: 2545870137479082720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altus_expr_6
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1525
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8278ee5d569387d00800000000000000
+      internalID: 970588829242001192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altus_expr_7
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1518
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b737682d8f560c0800000000000000
+      internalID: -4582983462697075954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altus_expr_8
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 1511
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048fee08eccc965a0800000000000000
+      internalID: -6527460997598349248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altus_expr_9
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 936
+        width: 499
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5320297294596520800000000000000
+      internalID: 2695778840032060255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altus_expr_10
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1206
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3bc780ae83ba000800000000000000
+      internalID: 48194798833415087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altus_expr_11
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 947
+        width: 475
+        height: 541
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be36638373dd635c0800000000000000
+      internalID: -4235955170259344405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: altus_expr_12
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 925
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4243f9ac0ab4b4d80800000000000000
+      internalID: -8265429537142131676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      altus_expr_0: 3364606277662040093
+      altus_expr_1: -5454020479982089
+      altus_expr_10: 48194798833415087
+      altus_expr_11: -4235955170259344405
+      altus_expr_12: -8265429537142131676
+      altus_expr_2: 3980685250874995857
+      altus_expr_3: -9068066495378548939
+      altus_expr_4: -8920560396706583049
+      altus_expr_5: 2545870137479082720
+      altus_expr_6: 970588829242001192
+      altus_expr_7: -4582983462697075954
+      altus_expr_8: -6527460997598349248
+      altus_expr_9: 2695778840032060255
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

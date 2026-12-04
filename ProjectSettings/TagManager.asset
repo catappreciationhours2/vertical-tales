@@ -13,7 +13,7 @@ TagManager:
   - Water
   - UI
   - Enemy
-  - 
+  - above-player
   - 
   - 
   - 
@@ -47,6 +47,9 @@ TagManager:
     locked: 0
   - name: player
     uniqueID: 2039176341
+    locked: 0
+  - name: above-player
+    uniqueID: 769288865
     locked: 0
   m_RenderingLayers:
   - Default

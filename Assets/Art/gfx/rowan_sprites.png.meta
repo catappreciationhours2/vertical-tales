@@ -1,0 +1,457 @@
+fileFormatVersion: 2
+guid: 08881aa33cb4241f7a32335a7d2cc5cd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6099314452331308315
+    second: rowan_sprites_0
+  - first:
+      213: 2297159529223144269
+    second: rowan_sprites_1
+  - first:
+      213: -7169732776838634075
+    second: rowan_sprites_2
+  - first:
+      213: -5367807475253127228
+    second: rowan_sprites_3
+  - first:
+      213: -2702822719789156344
+    second: rowan_sprites_4
+  - first:
+      213: 1786134073736711710
+    second: rowan_sprites_5
+  - first:
+      213: 2876916586794736825
+    second: rowan_sprites_6
+  - first:
+      213: 994548779259077097
+    second: rowan_sprites_7
+  - first:
+      213: 4431510725232943605
+    second: rowan_sprites_8
+  - first:
+      213: -8217015534425552234
+    second: rowan_sprites_9
+  - first:
+      213: -4110863405553090552
+    second: rowan_sprites_10
+  - first:
+      213: 9001288242299566687
+    second: rowan_sprites_11
+  - first:
+      213: -1481240794648247929
+    second: rowan_sprites_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rowan_sprites_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2499
+        width: 416
+        height: 666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b152d98cd2e15a450800000000000000
+      internalID: 6099314452331308315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rowan_sprites_1
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 2447
+        width: 402
+        height: 713
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43cfb3cb6621ef10800000000000000
+      internalID: 2297159529223144269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rowan_sprites_2
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 2445
+        width: 412
+        height: 692
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5ee0eb60eff7c90800000000000000
+      internalID: -7169732776838634075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rowan_sprites_3
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1755
+        width: 416
+        height: 666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7d9d68a87b185b0800000000000000
+      internalID: -5367807475253127228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rowan_sprites_4
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 1729
+        width: 414
+        height: 710
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808bc187e05ad7ad0800000000000000
+      internalID: -2702822719789156344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rowan_sprites_5
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 1698
+        width: 405
+        height: 678
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e4c4a0a7f99c810800000000000000
+      internalID: 1786134073736711710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rowan_sprites_6
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 974
+        width: 298
+        height: 693
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc5454a46cdce720800000000000000
+      internalID: 2876916586794736825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rowan_sprites_7
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 985
+        width: 378
+        height: 667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1298b68d85dcd00800000000000000
+      internalID: 994548779259077097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rowan_sprites_8
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 967
+        width: 240
+        height: 664
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1e7d38683ef7d30800000000000000
+      internalID: 4431510725232943605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rowan_sprites_9
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1050
+        width: 13
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ac2b438eb47fd80800000000000000
+      internalID: -8217015534425552234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rowan_sprites_10
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 189
+        width: 281
+        height: 670
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8000bdf438743f6c0800000000000000
+      internalID: -4110863405553090552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rowan_sprites_11
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 190
+        width: 335
+        height: 670
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a7a2b27fffaec70800000000000000
+      internalID: 9001288242299566687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rowan_sprites_12
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 168
+        width: 228
+        height: 670
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7818c206853917be0800000000000000
+      internalID: -1481240794648247929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rowan_sprites_0: 6099314452331308315
+      rowan_sprites_1: 2297159529223144269
+      rowan_sprites_10: -4110863405553090552
+      rowan_sprites_11: 9001288242299566687
+      rowan_sprites_12: -1481240794648247929
+      rowan_sprites_2: -7169732776838634075
+      rowan_sprites_3: -5367807475253127228
+      rowan_sprites_4: -2702822719789156344
+      rowan_sprites_5: 1786134073736711710
+      rowan_sprites_6: 2876916586794736825
+      rowan_sprites_7: 994548779259077097
+      rowan_sprites_8: 4431510725232943605
+      rowan_sprites_9: -8217015534425552234
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

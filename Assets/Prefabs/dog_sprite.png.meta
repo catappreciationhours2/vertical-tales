@@ -1,0 +1,1497 @@
+fileFormatVersion: 2
+guid: cfc29579a69774aff868ac5181de068c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7074925920440440983
+    second: dog_sprite_0
+  - first:
+      213: -6050268594417182481
+    second: dog_sprite_1
+  - first:
+      213: -1785334239024548305
+    second: dog_sprite_2
+  - first:
+      213: 470488195804763210
+    second: dog_sprite_3
+  - first:
+      213: 2091858634222375510
+    second: dog_sprite_4
+  - first:
+      213: 3546796076480862402
+    second: dog_sprite_5
+  - first:
+      213: 843087908755924133
+    second: dog_sprite_6
+  - first:
+      213: 4444337951289273770
+    second: dog_sprite_7
+  - first:
+      213: 112538012486469120
+    second: dog_sprite_8
+  - first:
+      213: -7756553979070380076
+    second: dog_sprite_9
+  - first:
+      213: -3569383445845470865
+    second: dog_sprite_10
+  - first:
+      213: -4969786520128233834
+    second: dog_sprite_11
+  - first:
+      213: 8024827996381743997
+    second: dog_sprite_12
+  - first:
+      213: 8412334008915512020
+    second: dog_sprite_13
+  - first:
+      213: -3498669046789358293
+    second: dog_sprite_14
+  - first:
+      213: 3738388961333515429
+    second: dog_sprite_15
+  - first:
+      213: -5925060838911286082
+    second: dog_sprite_16
+  - first:
+      213: 4124627683652250938
+    second: dog_sprite_17
+  - first:
+      213: 1733360597628849621
+    second: dog_sprite_18
+  - first:
+      213: -4092558489237495538
+    second: dog_sprite_19
+  - first:
+      213: 7130120756783398544
+    second: dog_sprite_20
+  - first:
+      213: -5364246423359435461
+    second: dog_sprite_21
+  - first:
+      213: 5700569124873466292
+    second: dog_sprite_22
+  - first:
+      213: 2470437751516576016
+    second: dog_sprite_23
+  - first:
+      213: 8904991846820159546
+    second: dog_sprite_24
+  - first:
+      213: -2055991351089906598
+    second: dog_sprite_25
+  - first:
+      213: -859740692435347178
+    second: dog_sprite_26
+  - first:
+      213: -7863234168913821427
+    second: dog_sprite_27
+  - first:
+      213: 6435760745816040936
+    second: dog_sprite_28
+  - first:
+      213: 8280620662967760051
+    second: dog_sprite_29
+  - first:
+      213: 2961697004417117403
+    second: dog_sprite_30
+  - first:
+      213: -8217160607912795040
+    second: dog_sprite_31
+  - first:
+      213: -6845350587105247102
+    second: dog_sprite_32
+  - first:
+      213: -4984972478644947694
+    second: dog_sprite_33
+  - first:
+      213: -3626225373131354585
+    second: dog_sprite_34
+  - first:
+      213: -5207029536002829696
+    second: dog_sprite_35
+  - first:
+      213: -6847700651165923159
+    second: dog_sprite_36
+  - first:
+      213: -8439288543849664813
+    second: dog_sprite_37
+  - first:
+      213: -4818828188625655931
+    second: dog_sprite_38
+  - first:
+      213: -2041925275479914074
+    second: dog_sprite_39
+  - first:
+      213: 4095369445389916714
+    second: dog_sprite_40
+  - first:
+      213: -3783124038482021016
+    second: dog_sprite_41
+  - first:
+      213: 5572304915539582133
+    second: dog_sprite_42
+  - first:
+      213: 793518633535480259
+    second: dog_sprite_43
+  - first:
+      213: -7628638365543910960
+    second: dog_sprite_44
+  - first:
+      213: -233014080232733610
+    second: dog_sprite_45
+  - first:
+      213: -7177683242777338829
+    second: dog_sprite_46
+  - first:
+      213: -8000245242761373975
+    second: dog_sprite_47
+  - first:
+      213: 3968318330790155703
+    second: dog_sprite_48
+  - first:
+      213: 9015178586268688796
+    second: dog_sprite_49
+  - first:
+      213: -7373755728745063780
+    second: dog_sprite_50
+  - first:
+      213: -717311429059538610
+    second: dog_sprite_51
+  - first:
+      213: 8186954079525641251
+    second: dog_sprite_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dog_sprite_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 3180
+        width: 328
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967a1f32c50d0dd90800000000000000
+      internalID: -7074925920440440983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_1
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 3192
+        width: 351
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8df02e4c0290ca0800000000000000
+      internalID: -6050268594417182481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_2
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 3185
+        width: 320
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26799df7f73937e0800000000000000
+      internalID: -1785334239024548305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_3
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 3392
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4415f57582878600800000000000000
+      internalID: 470488195804763210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_4
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 3148
+        width: 302
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652982d3856c70d10800000000000000
+      internalID: 2091858634222375510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_5
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 2809
+        width: 329
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c814656d30c83130800000000000000
+      internalID: 3546796076480862402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_6
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 2811
+        width: 352
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4e2d37cff33bb00800000000000000
+      internalID: 843087908755924133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_7
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 2803
+        width: 320
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad6260d1d57dad30800000000000000
+      internalID: 4444337951289273770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_8
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 2792
+        width: 302
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0060cf1e9b0df8100800000000000000
+      internalID: 112538012486469120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_9
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 3036
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d70e54804f2b5490800000000000000
+      internalID: -7756553979070380076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_10
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 2369
+        width: 154
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61983bdaa0077ec0800000000000000
+      internalID: -3569383445845470865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_11
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 2377
+        width: 157
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e5b32bd75c70bb0800000000000000
+      internalID: -4969786520128233834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_12
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 2375
+        width: 152
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b81fb9b8aed5f60800000000000000
+      internalID: 8024827996381743997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_13
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 2374
+        width: 156
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dac85de53d9eb470800000000000000
+      internalID: 8412334008915512020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_14
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 2009
+        width: 358
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d3777e90b327fc0800000000000000
+      internalID: -3498669046789358293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_15
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 2006
+        width: 360
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4968814fc61e330800000000000000
+      internalID: 3738388961333515429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_16
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 2010
+        width: 358
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb46d103f84f5cda0800000000000000
+      internalID: -5925060838911286082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_17
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 2029
+        width: 358
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3da5da660f9d3930800000000000000
+      internalID: 4124627683652250938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_18
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 2058
+        width: 358
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd8351a7422e0810800000000000000
+      internalID: 1733360597628849621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_19
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 2133
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e016d72ccbf4437c0800000000000000
+      internalID: -4092558489237495538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_20
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 2066
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09eb6b12d0743f260800000000000000
+      internalID: 7130120756783398544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_21
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 2043
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d40088c4e5e85b0800000000000000
+      internalID: -5364246423359435461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_22
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 2022
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b174a98a6d7c1f40800000000000000
+      internalID: 5700569124873466292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_23
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1668
+        width: 153
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0193cdacb02c84220800000000000000
+      internalID: 2470437751516576016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_24
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1651
+        width: 151
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30277d67e2e49b70800000000000000
+      internalID: 8904991846820159546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_25
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 1666
+        width: 158
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cb20162c6a773e0800000000000000
+      internalID: -2055991351089906598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_26
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 1963
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619517435669114f0800000000000000
+      internalID: -859740692435347178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_27
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 1962
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d018d204f2e20e290800000000000000
+      internalID: -7863234168913821427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_28
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 1649
+        width: 139
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5a4c9dc4a605950800000000000000
+      internalID: 6435760745816040936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_29
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1643
+        width: 167
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4f3ffce9caae270800000000000000
+      internalID: 8280620662967760051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_30
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1644
+        width: 166
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcee98dbbf0a1920800000000000000
+      internalID: 2961697004417117403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_31
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 1668
+        width: 160
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0646607a6f7c6fd80800000000000000
+      internalID: -8217160607912795040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_32
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1892
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2808494c8ed6001a0800000000000000
+      internalID: -6845350587105247102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_33
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1345
+        width: 358
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215f44331f1d1dab0800000000000000
+      internalID: -4984972478644947694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_34
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1331
+        width: 360
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e4ff65c3f0dadc0800000000000000
+      internalID: -3626225373131354585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_35
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 1331
+        width: 358
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082959b993aecb7b0800000000000000
+      internalID: -5207029536002829696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_36
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 1339
+        width: 358
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a84b07d98418f0a0800000000000000
+      internalID: -6847700651165923159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_37
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 1352
+        width: 358
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de21da58cf91ea80800000000000000
+      internalID: -8439288543849664813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_38
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 1427
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587245f2b45102db0800000000000000
+      internalID: -4818828188625655931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1375
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9c021d7cf99a3e0800000000000000
+      internalID: -2041925275479914074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_40
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 1360
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a5478ffcca5d830800000000000000
+      internalID: 4095369445389916714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_41
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 1343
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865b9091bb4af7bc0800000000000000
+      internalID: -3783124038482021016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_42
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1353
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc56ee1ccdc45d40800000000000000
+      internalID: 5572304915539582133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_43
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 986
+        width: 154
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c129823ef4230b00800000000000000
+      internalID: 793518633535480259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_44
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 984
+        width: 155
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1b6d523d1a12690800000000000000
+      internalID: -7628638365543910960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_45
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 975
+        width: 152
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6544018bdea24ccf0800000000000000
+      internalID: -233014080232733610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_46
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 963
+        width: 230
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c9bf3ae1fb36c90800000000000000
+      internalID: -7177683242777338829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_47
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 653
+        width: 155
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6133db65b69f090800000000000000
+      internalID: -8000245242761373975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_48
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 654
+        width: 162
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b51b6e2f7c421730800000000000000
+      internalID: 3968318330790155703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_49
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 626
+        width: 159
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91e045e8295c1d70800000000000000
+      internalID: 9015178586268688796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_50
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 636
+        width: 148
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a16a78b382ba990800000000000000
+      internalID: -7373755728745063780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_51
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 643
+        width: 161
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4114954e099b06f0800000000000000
+      internalID: -717311429059538610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dog_sprite_52
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 843
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c9f86eb57ed9170800000000000000
+      internalID: 8186954079525641251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dog_sprite_0: -7074925920440440983
+      dog_sprite_1: -6050268594417182481
+      dog_sprite_10: -3569383445845470865
+      dog_sprite_11: -4969786520128233834
+      dog_sprite_12: 8024827996381743997
+      dog_sprite_13: 8412334008915512020
+      dog_sprite_14: -3498669046789358293
+      dog_sprite_15: 3738388961333515429
+      dog_sprite_16: -5925060838911286082
+      dog_sprite_17: 4124627683652250938
+      dog_sprite_18: 1733360597628849621
+      dog_sprite_19: -4092558489237495538
+      dog_sprite_2: -1785334239024548305
+      dog_sprite_20: 7130120756783398544
+      dog_sprite_21: -5364246423359435461
+      dog_sprite_22: 5700569124873466292
+      dog_sprite_23: 2470437751516576016
+      dog_sprite_24: 8904991846820159546
+      dog_sprite_25: -2055991351089906598
+      dog_sprite_26: -859740692435347178
+      dog_sprite_27: -7863234168913821427
+      dog_sprite_28: 6435760745816040936
+      dog_sprite_29: 8280620662967760051
+      dog_sprite_3: 470488195804763210
+      dog_sprite_30: 2961697004417117403
+      dog_sprite_31: -8217160607912795040
+      dog_sprite_32: -6845350587105247102
+      dog_sprite_33: -4984972478644947694
+      dog_sprite_34: -3626225373131354585
+      dog_sprite_35: -5207029536002829696
+      dog_sprite_36: -6847700651165923159
+      dog_sprite_37: -8439288543849664813
+      dog_sprite_38: -4818828188625655931
+      dog_sprite_39: -2041925275479914074
+      dog_sprite_4: 2091858634222375510
+      dog_sprite_40: 4095369445389916714
+      dog_sprite_41: -3783124038482021016
+      dog_sprite_42: 5572304915539582133
+      dog_sprite_43: 793518633535480259
+      dog_sprite_44: -7628638365543910960
+      dog_sprite_45: -233014080232733610
+      dog_sprite_46: -7177683242777338829
+      dog_sprite_47: -8000245242761373975
+      dog_sprite_48: 3968318330790155703
+      dog_sprite_49: 9015178586268688796
+      dog_sprite_5: 3546796076480862402
+      dog_sprite_50: -7373755728745063780
+      dog_sprite_51: -717311429059538610
+      dog_sprite_52: 8186954079525641251
+      dog_sprite_6: 843087908755924133
+      dog_sprite_7: 4444337951289273770
+      dog_sprite_8: 112538012486469120
+      dog_sprite_9: -7756553979070380076
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

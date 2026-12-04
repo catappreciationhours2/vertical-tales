@@ -1,0 +1,1391 @@
+fileFormatVersion: 2
+guid: c53e777b58e2343858bfb994a5415317
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7288358141550185661
+    second: mycena_0
+  - first:
+      213: 9042372352334112875
+    second: mycena_1
+  - first:
+      213: -2400672737954680141
+    second: mycena_2
+  - first:
+      213: 722663921127485292
+    second: mycena_3
+  - first:
+      213: 9023504023850896812
+    second: mycena_4
+  - first:
+      213: 5298779359088403156
+    second: mycena_5
+  - first:
+      213: -5679844098831422274
+    second: mycena_6
+  - first:
+      213: -6441194758906659266
+    second: mycena_7
+  - first:
+      213: -6359867421866613055
+    second: mycena_8
+  - first:
+      213: -4505920904365632503
+    second: mycena_9
+  - first:
+      213: 5306101521198110061
+    second: mycena_10
+  - first:
+      213: 5193771812219977111
+    second: mycena_11
+  - first:
+      213: 6164358311655988735
+    second: mycena_12
+  - first:
+      213: -8234335507439620490
+    second: mycena_13
+  - first:
+      213: 2999382118165265786
+    second: mycena_14
+  - first:
+      213: 8211605593641095614
+    second: mycena_15
+  - first:
+      213: 4265606396909114288
+    second: mycena_16
+  - first:
+      213: -8239782636335020688
+    second: mycena_17
+  - first:
+      213: -4573272146825443653
+    second: mycena_18
+  - first:
+      213: 4932866442093495889
+    second: mycena_19
+  - first:
+      213: 587870359179305436
+    second: mycena_20
+  - first:
+      213: -7809559751729163573
+    second: mycena_21
+  - first:
+      213: 449106285076929825
+    second: mycena_22
+  - first:
+      213: -5142310463387264529
+    second: mycena_23
+  - first:
+      213: -1896321299033169120
+    second: mycena_24
+  - first:
+      213: 4517850143108705664
+    second: mycena_25
+  - first:
+      213: 905271959912388049
+    second: mycena_26
+  - first:
+      213: 7731643397490391288
+    second: mycena_27
+  - first:
+      213: -123591136722829834
+    second: mycena_28
+  - first:
+      213: 2894787455353073243
+    second: mycena_29
+  - first:
+      213: -8416335163494658570
+    second: mycena_30
+  - first:
+      213: -8801343450799125260
+    second: mycena_31
+  - first:
+      213: 3326401193606975873
+    second: mycena_32
+  - first:
+      213: -5071008371914311765
+    second: mycena_33
+  - first:
+      213: 6970834043543638216
+    second: mycena_34
+  - first:
+      213: 1507788788021517511
+    second: mycena_35
+  - first:
+      213: 8213804764101967158
+    second: mycena_36
+  - first:
+      213: 3790565537542057775
+    second: mycena_37
+  - first:
+      213: 2136543042255017138
+    second: mycena_38
+  - first:
+      213: -3913010121862260664
+    second: mycena_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mycena_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3117
+        width: 165
+        height: 375
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3433319b2ec8ada90800000000000000
+      internalID: -7288358141550185661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_1
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 3444
+        width: 5
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6820b3feb5fc7d70800000000000000
+      internalID: 9042372352334112875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_2
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 3115
+        width: 156
+        height: 384
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b23f383dd81faed0800000000000000
+      internalID: -2400672737954680141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_3
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 3451
+        width: 5
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f6bc6e10b670a00800000000000000
+      internalID: 722663921127485292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_4
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 3114
+        width: 150
+        height: 379
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadc0f2e91de93d70800000000000000
+      internalID: 9023504023850896812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_5
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 3447
+        width: 6
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2e2a1c0cb098940800000000000000
+      internalID: 5298779359088403156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_6
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 3103
+        width: 129
+        height: 392
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebced8d92e32d21b0800000000000000
+      internalID: -5679844098831422274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_7
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 3442
+        width: 29
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3eb2426e774c96a0800000000000000
+      internalID: -6441194758906659266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_8
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 3091
+        width: 155
+        height: 399
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6af0d96463db7a0800000000000000
+      internalID: -6359867421866613055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_9
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 3100
+        width: 177
+        height: 383
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90497459fc0c771c0800000000000000
+      internalID: -4505920904365632503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_10
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 2694
+        width: 165
+        height: 368
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d655c29783f03a940800000000000000
+      internalID: 5306101521198110061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_11
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 2698
+        width: 160
+        height: 374
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dfec702fbf31840800000000000000
+      internalID: 5193771812219977111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_12
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 3011
+        width: 5
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd5b7a69333c8550800000000000000
+      internalID: 6164358311655988735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_13
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 2679
+        width: 161
+        height: 381
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67eecadbb73c9bd80800000000000000
+      internalID: -8234335507439620490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_14
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 2672
+        width: 122
+        height: 390
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d36e22522ff9920800000000000000
+      internalID: 2999382118165265786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_15
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 2670
+        width: 157
+        height: 397
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1969cc7cb75f170800000000000000
+      internalID: 8211605593641095614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_16
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 2672
+        width: 175
+        height: 383
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3d667fa6a723b30800000000000000
+      internalID: 4265606396909114288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_17
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 2691
+        width: 5
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075c1d6395966ad80800000000000000
+      internalID: -8239782636335020688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_18
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 2038
+        width: 238
+        height: 489
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6084376397880c0800000000000000
+      internalID: -4573272146825443653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_19
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 2053
+        width: 268
+        height: 504
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1568d65c4ef057440800000000000000
+      internalID: 4932866442093495889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_20
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1976
+        width: 511
+        height: 631
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd12ddc1af8882800800000000000000
+      internalID: 587870359179305436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_21
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 2129
+        width: 193
+        height: 380
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2def958cede9390800000000000000
+      internalID: -7809559751729163573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_22
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 2461
+        width: 5
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12dd76c69cb8b3600800000000000000
+      internalID: 449106285076929825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_23
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 2370
+        width: 6
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe91701f0e7d2a8b0800000000000000
+      internalID: -5142310463387264529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_24
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1773
+        width: 5
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023ee1f53d9eea5e0800000000000000
+      internalID: -1896321299033169120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_25
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1450
+        width: 283
+        height: 472
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d2170c4c0a2be30800000000000000
+      internalID: 4517850143108705664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_26
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1771
+        width: 5
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d513bb1d0c209c00800000000000000
+      internalID: 905271959912388049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_27
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 1448
+        width: 266
+        height: 474
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8b86db4b05c4b60800000000000000
+      internalID: 7731643397490391288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_28
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1415
+        width: 469
+        height: 481
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fdbf36148ae84ef0800000000000000
+      internalID: -123591136722829834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_29
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 1424
+        width: 217
+        height: 382
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ea3987ad95c2820800000000000000
+      internalID: 2894787455353073243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_30
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 1758
+        width: 5
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd854da2cb233b80800000000000000
+      internalID: -8416335163494658570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_31
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 824
+        width: 301
+        height: 491
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc48e453c85bd580800000000000000
+      internalID: -8801343450799125260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_32
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1304
+        width: 15
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1811165f240c92e20800000000000000
+      internalID: 3326401193606975873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_33
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 829
+        width: 303
+        height: 491
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7f30bc0c820a9b0800000000000000
+      internalID: -5071008371914311765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_34
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1310
+        width: 18
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c05e9921a06db060800000000000000
+      internalID: 6970834043543638216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_35
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1276
+        width: 4
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ccd6520aedbce410800000000000000
+      internalID: 1507788788021517511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_36
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1270
+        width: 17
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d75b21aeb4df170800000000000000
+      internalID: 8213804764101967158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_37
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 777
+        width: 606
+        height: 497
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f280be54bca9430800000000000000
+      internalID: 3790565537542057775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_38
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 816
+        width: 201
+        height: 397
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b451f8b39686ad10800000000000000
+      internalID: 2136543042255017138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_39
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 938
+        width: 12
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84854e3b60232b9c0800000000000000
+      internalID: -3913010121862260664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 183
+        width: 418
+        height: 493
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f415f3762c32c4f308112d6d5760c0ae
+      internalID: -927778276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_41
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 667
+        width: 20
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 256f71da964334babb00e9a3fbc54913
+      internalID: 948217363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_42
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 653
+        width: 15
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb5e6a9ced37b4277b280915c4efbf92
+      internalID: -1671821666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_43
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 657
+        width: 21
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a7ee9ec67ef44085977b6cc717393c2
+      internalID: 7247860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_44
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 170
+        width: 297
+        height: 493
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bbcf727dac904f548bc2888afcc898e
+      internalID: -955105704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_45
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 166
+        width: 605
+        height: 499
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d9e5e772ec0b4cf79200278131d0973
+      internalID: -162613595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_46
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 595
+        width: 35
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3f2dd34d5c6b43ed976f33e7d986844
+      internalID: -723376079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_47
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 270
+        width: 12
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14d7b681b1dd64f8bbd358ae7263c85b
+      internalID: -537981818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_48
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 163
+        width: 192
+        height: 386
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be95a78e41a4940cf86b35a8541a386d
+      internalID: 2001565749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mycena_49
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 287
+        width: 9
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8238e7ecac87148b09553c556ae1bc54
+      internalID: 1382825060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 170d795ab42734f38b52dfb7b93df8e7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      mycena_0: -7288358141550185661
+      mycena_1: 9042372352334112875
+      mycena_10: 5306101521198110061
+      mycena_11: 5193771812219977111
+      mycena_12: 6164358311655988735
+      mycena_13: -8234335507439620490
+      mycena_14: 2999382118165265786
+      mycena_15: 8211605593641095614
+      mycena_16: 4265606396909114288
+      mycena_17: -8239782636335020688
+      mycena_18: -4573272146825443653
+      mycena_19: 4932866442093495889
+      mycena_2: -2400672737954680141
+      mycena_20: 587870359179305436
+      mycena_21: -7809559751729163573
+      mycena_22: 449106285076929825
+      mycena_23: -5142310463387264529
+      mycena_24: -1896321299033169120
+      mycena_25: 4517850143108705664
+      mycena_26: 905271959912388049
+      mycena_27: 7731643397490391288
+      mycena_28: -123591136722829834
+      mycena_29: 2894787455353073243
+      mycena_3: 722663921127485292
+      mycena_30: -8416335163494658570
+      mycena_31: -8801343450799125260
+      mycena_32: 3326401193606975873
+      mycena_33: -5071008371914311765
+      mycena_34: 6970834043543638216
+      mycena_35: 1507788788021517511
+      mycena_36: 8213804764101967158
+      mycena_37: 3790565537542057775
+      mycena_38: 2136543042255017138
+      mycena_39: -3913010121862260664
+      mycena_4: 9023504023850896812
+      mycena_40: -927778276
+      mycena_41: 948217363
+      mycena_42: -1671821666
+      mycena_43: 7247860
+      mycena_44: -955105704
+      mycena_45: -162613595
+      mycena_46: -723376079
+      mycena_47: -537981818
+      mycena_48: 2001565749
+      mycena_49: 1382825060
+      mycena_5: 5298779359088403156
+      mycena_6: -5679844098831422274
+      mycena_7: -6441194758906659266
+      mycena_8: -6359867421866613055
+      mycena_9: -4505920904365632503
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

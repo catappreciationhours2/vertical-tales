@@ -9,7 +9,19 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
+    path: Assets/Scenes/Intro_Cutscene.unity
+    guid: 45415e29774e947ed97e940c09bc139e
+  - enabled: 1
     path: Assets/Scenes/main.unity
     guid: fe718e52f0498c647b0b7f8f3e3bac0c
+  - enabled: 1
+    path: Assets/Scenes/Corridor.unity
+    guid: 6103395c06fda4b71b9ad325a19e0e5b
+  - enabled: 1
+    path: Assets/Scenes/Arena.unity
+    guid: eafb22d514dd04336b363ce0ebb4f5a9
+  - enabled: 1
+    path: Assets/Scenes/Town.unity
+    guid: 0aae7014cffec4fb9982bbef50147349
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

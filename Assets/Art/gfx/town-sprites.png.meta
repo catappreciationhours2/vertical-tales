@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: 6c137de8a074b4873b44654e7375f08f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4521847921311006579
+    second: town-sprites_0
+  - first:
+      213: -4709174976930732640
+    second: town-sprites_1
+  - first:
+      213: 312822343751853756
+    second: town-sprites_2
+  - first:
+      213: -8333565723215453115
+    second: town-sprites_3
+  - first:
+      213: 7331324431099912485
+    second: town-sprites_4
+  - first:
+      213: 6645345694999313602
+    second: town-sprites_5
+  - first:
+      213: 8986142806286654003
+    second: town-sprites_6
+  - first:
+      213: -346791678196508877
+    second: town-sprites_7
+  - first:
+      213: -8953604975641560501
+    second: town-sprites_8
+  - first:
+      213: 6622115369284943986
+    second: town-sprites_9
+  - first:
+      213: 5842658042799852611
+    second: town-sprites_10
+  - first:
+      213: 9180289523113563839
+    second: town-sprites_11
+  - first:
+      213: 7545513843659861799
+    second: town-sprites_12
+  - first:
+      213: 7090201648675308680
+    second: town-sprites_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: town-sprites_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2589
+        width: 424
+        height: 1622
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d804be9f54b2f31c0800000000000000
+      internalID: -4521847921311006579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_1
+      rect:
+        serializedVersion: 2
+        x: 2494
+        y: 2891
+        width: 164
+        height: 1338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5a2ea0f46a5aeb0800000000000000
+      internalID: -4709174976930732640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_2
+      rect:
+        serializedVersion: 2
+        x: 2982
+        y: 1504
+        width: 667
+        height: 1597
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb66225a34e575400800000000000000
+      internalID: 312822343751853756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_3
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1144
+        width: 764
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5442f5bb02a395c80800000000000000
+      internalID: -8333565723215453115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_4
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1571
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5216ad02ab81eb560800000000000000
+      internalID: 7331324431099912485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_5
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 1342
+        width: 164
+        height: 1337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccfa1873b2093c50800000000000000
+      internalID: 6645345694999313602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_6
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1133
+        width: 298
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ad5ad854135bc70800000000000000
+      internalID: 8986142806286654003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_7
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1235
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337190a5ec2ff2bf0800000000000000
+      internalID: -346791678196508877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_8
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 1183
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4af6bf76b76eb380800000000000000
+      internalID: -8953604975641560501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_9
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1109
+        width: 113
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27042e7c7da76eb50800000000000000
+      internalID: 6622115369284943986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_10
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 1109
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c0a21c88a451150800000000000000
+      internalID: 5842658042799852611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_11
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 1131
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb69c689ea0f66f70800000000000000
+      internalID: 9180289523113563839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_12
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 1135
+        width: 51
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f632becdc07b860800000000000000
+      internalID: 7545513843659861799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: town-sprites_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 3649
+        height: 1026
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8844e2f75d4756260800000000000000
+      internalID: 7090201648675308680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      town-sprites_0: -4521847921311006579
+      town-sprites_1: -4709174976930732640
+      town-sprites_10: 5842658042799852611
+      town-sprites_11: 9180289523113563839
+      town-sprites_12: 7545513843659861799
+      town-sprites_13: 7090201648675308680
+      town-sprites_2: 312822343751853756
+      town-sprites_3: -8333565723215453115
+      town-sprites_4: 7331324431099912485
+      town-sprites_5: 6645345694999313602
+      town-sprites_6: 8986142806286654003
+      town-sprites_7: -346791678196508877
+      town-sprites_8: -8953604975641560501
+      town-sprites_9: 6622115369284943986
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
